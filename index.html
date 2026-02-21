@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bindu | Assistant Professor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #2d2d2d;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 0;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #3a3a7a;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #5b6cff;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #3a3a7a;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            background: #5b6cff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #3f4fd8;
+        }
+
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            text-align: center;
+        }
+
+        .about img {
+            width: 180px;
+            border-radius: 50%;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .about-text {
+            max-width: 500px;
+        }
+
+        .about-text h2 {
+            margin-bottom: 15px;
+            color: #3a3a7a;
+        }
+
+        .projects-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: #3a3a7a;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: 0.3s ease;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #444;
+        }
+
+        .contact-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #3a3a7a;
+        }
+
+        .contact form {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            font-size: 14px;
+        }
+
+        .contact textarea {
+            resize: none;
+            height: 120px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background: #ffffff;
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h1>Bindu</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container">
+        <h2>Hello, I'm Bindu</h2>
+        <p>Assistant Professor passionate about teaching, research, and guiding students toward academic excellence. I focus on delivering quality education and fostering innovative thinking.</p>
+        <a href="#contact" class="btn">Get In Touch</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="container about">
+        <img src="https://via.placeholder.com/180" alt="Bindu Profile Photo">
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>I am an Assistant Professor dedicated to inspiring students and contributing to academic research. My interests include curriculum development, mentoring, and engaging in scholarly activities that enhance learning experiences.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2 class="projects-title">Projects & Work</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Research Publication</h3>
+                <p>Published academic research focusing on innovative methodologies and practical applications in education.</p>
+            </div>
+            <div class="card">
+                <h3>Curriculum Development</h3>
+                <p>Designed and structured course materials to enhance student engagement and learning outcomes.</p>
+            </div>
+            <div class="card">
+                <h3>Student Mentorship Program</h3>
+                <p>Led mentoring initiatives to support student growth, academic planning, and career development.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="container">
+        <h2 class="contact-title">Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Bindu | Assistant Professor. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
